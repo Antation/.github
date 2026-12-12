@@ -2,9 +2,9 @@
 
 <p align="center"><b>English</b> · <a href="https://github.com/Antation/.github/blob/main/profile/README.ko.md">한국어</a></p>
 
-**Antation Plugin OSS** is an open-source project where anyone can freely build and submit plugins for [Antation](https://antation.com).
+## Open-source plugins for Antation, built by anyone.
 
-Turn your own way of studying (notes, practice questions, flashcards) into a plugin (a Claude skill) and send it in. Plugins merged after review by the Antation team can be installed by anyone.
+**Antation Plugin OSS** is an open-source project where anyone can freely build and submit plugins for [Antation](https://antation.com). Turn your own way of studying (notes, practice questions, flashcards) into a plugin (a Claude skill) and send it in. Plugins merged after review by the Antation team can be installed by anyone.
 
 ## Repositories
 

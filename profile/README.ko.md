@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://github.com/Antation">English</a> · <b>한국어</b></p>
 
-**Antation Plugin OSS** 는 [Antation](https://antation.com)에 들어갈 플러그인을 누구나 자유롭게 만들고 올릴 수 있는 오픈소스 프로젝트예요.
+## 누구나 만들어 올리는 Antation 오픈소스 플러그인
 
-정리본, 문제 만들기, 암기 카드처럼 공부에 쓰는 자기만의 방식을 플러그인(Claude 스킬)으로 만들어 올려 주세요. Antation 팀이 심사해 합친 플러그인은 누구나 설치해 쓸 수 있어요.
+**Antation Plugin OSS** 는 [Antation](https://antation.com)에 들어갈 플러그인을 누구나 자유롭게 만들고 올릴 수 있는 오픈소스 프로젝트예요. 정리본, 문제 만들기, 암기 카드처럼 공부에 쓰는 자기만의 방식을 플러그인(Claude 스킬)으로 만들어 올려 주세요. Antation 팀이 심사해 합친 플러그인은 누구나 설치해 쓸 수 있어요.
 
 ## 저장소
 
