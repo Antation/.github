@@ -1,42 +1,40 @@
 <p align="center"><img src="banner.png" alt="Antation Plugin OSS" width="100%"></p>
 
-**Antation Plugin OSS** 는 [Antation](https://antation.com)에 들어갈 플러그인을 누구나 자유롭게 만들고 올릴 수 있는 오픈소스 프로젝트예요.
+<p align="center"><b>English</b> · <a href="https://github.com/Antation/.github/blob/main/profile/README.ko.md">한국어</a></p>
 
-정리본, 문제 만들기, 암기 카드처럼 공부에 쓰는 자기만의 방식을 플러그인(Claude 스킬)으로 만들어 올려 주세요. Antation 팀이 심사해 합친 플러그인은 누구나 설치해 쓸 수 있어요.
+**Antation Plugin OSS** is an open-source project where anyone can freely build and submit plugins for [Antation](https://antation.com).
 
-## 저장소
+Turn your own way of studying (notes, practice questions, flashcards) into a plugin (a Claude skill) and send it in. Plugins merged after review by the Antation team can be installed by anyone.
 
-| 저장소 | 내용 |
+## Repositories
+
+| Repository | What's inside |
 |---|---|
-| [med-notes](https://github.com/Antation/med-notes) | 의대생을 위한 정리 노트 스킬 모음. 첫 스킬은 족보·교수님 강조를 색으로 가른 표 정리본 |
+| [med-notes](https://github.com/Antation/med-notes) | Study note skills for medical students. The first skill makes color-coded table notes from past exams and what the professor stressed |
 
-## 플러그인 만드는 법
+## How to build a plugin
 
-1. 올릴 저장소(예: [med-notes](https://github.com/Antation/med-notes))를 포크해요.
-2. `templates/plugin` 폴더를 `plugins/<플러그인 이름>/` 으로 복사해요.
-3. 채워요.
-   - `.claude-plugin/plugin.json`: 이름과 한 줄 소개
-   - `skills/<이름>/SKILL.md`: Claude 에게 무엇을 어떤 순서로 만들지 알려 주는 본문
-   - `README.md`: 쓰는 법과 지어낸 예시
-4. 직접 써 봐요: `claude --plugin-dir plugins/<플러그인 이름>`
-5. PR 을 열어요. 이미 쓰던 스킬이 있다면 그 폴더를 그대로 넣어도 돼요.
+1. Fork the repository you want to add to (for example [med-notes](https://github.com/Antation/med-notes)).
+2. Copy the `templates/plugin` folder to `plugins/<plugin-name>/`.
+3. Fill it in.
+   - `.claude-plugin/plugin.json`: the name and a one-line description
+   - `skills/<name>/SKILL.md`: tells Claude what to make and in what order
+   - `README.md`: how to use it, with a made-up example
+4. Try it yourself: `claude --plugin-dir plugins/<plugin-name>`
+5. Open a pull request. If you already have a skill you use, you can drop its folder in as is.
 
-## 심사와 머지
+## Review and merge
 
-- 모든 PR 은 **Antation 팀의 심사를 거친 뒤 머지돼요.**
-- 머지된 플러그인만 설치 목록에 올라가요.
-- 실제로 공부에 쓰이는지, Claude 에게 분명하게 말하는지 봐요. 스크립트·훅·MCP 가 들어 있으면 더 꼼꼼히 봐요.
-- 족보·강의록·전사본 원문, 학교·교수님 실명, 남의 프롬프트를 허락 없이 옮긴 것은 머지하지 않아요.
+- **Every PR is reviewed by the Antation team before it is merged.**
+- Only merged plugins are added to the install list.
+- We check that it's genuinely useful for studying and that it tells Claude clearly what to do. Plugins with scripts, hooks or MCP servers get a closer look.
+- We don't merge past exams, lecture slides or transcripts, school or professor names, or someone else's prompt copied without permission.
 
-자세한 기준은 각 저장소의 `CONTRIBUTING.md` 에 있어요.
+Each repository's `CONTRIBUTING.md` has the full criteria. Docs are in English with Korean versions alongside, and skills answer in the language you write in.
 
-## 설치
+## Install
 
 ```
 /plugin marketplace add Antation/med-notes
 /plugin install table-notes@med-notes
 ```
-
----
-
-**English.** Antation Plugin OSS is an open-source project where anyone can build and submit plugins (Claude skills) for [Antation](https://antation.com). Every pull request is reviewed by the Antation team before it is merged.
